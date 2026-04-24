@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "WkzS4fNPXfkYJYvwpOdcrBZTz7XdN6SfwpczBLm+LeFEg2pzeCwQLfOcb8r4CIPndHecQqsuOhbSHIge7IZKTw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\angeldvvp\\source\\repos\\ProyectoGrupo2\\ProyectoGrupo2\\ProyectoGrupo2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\grapecity.datavisualization\\0.1.248\\grapecity.datavisualization.0.1.248.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\grapecity.datavisualization.chart\\0.4.136\\grapecity.datavisualization.chart.0.4.136.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\microsoft.csharp\\4.4.1\\microsoft.csharp.4.4.1.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\microsoft.netcore.platforms\\3.1.0\\microsoft.netcore.platforms.3.1.0.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\microsoft.win32.registry\\4.7.0\\microsoft.win32.registry.4.7.0.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\newtonsoft.json\\11.0.2\\newtonsoft.json.11.0.2.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\runtime.native.system.data.sqlclient.sni\\4.7.0\\runtime.native.system.data.sqlclient.sni.4.7.0.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\runtime.win-arm64.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-arm64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\runtime.win-x64.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-x64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\runtime.win-x86.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-x86.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\system.data.sqlclient\\4.8.5\\system.data.sqlclient.4.8.5.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\system.security.accesscontrol\\4.7.0\\system.security.accesscontrol.4.7.0.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\system.security.principal.windows\\4.7.0\\system.security.principal.windows.4.7.0.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\system.text.json\\5.0.2\\system.text.json.5.0.2.nupkg.sha512",
+    "C:\\Users\\angeldvvp\\.nuget\\packages\\winforms.datavisualization\\1.8.0\\winforms.datavisualization.1.8.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,12 @@
+C:\Users\angeldvvp\source\repos\ProyectoGrupo2\CapaDatos\bin\Debug\net6.0\CapaDatos.deps.json
+C:\Users\angeldvvp\source\repos\ProyectoGrupo2\CapaDatos\bin\Debug\net6.0\CapaDatos.dll
+C:\Users\angeldvvp\source\repos\ProyectoGrupo2\CapaDatos\bin\Debug\net6.0\CapaDatos.pdb
+C:\Users\angeldvvp\source\repos\ProyectoGrupo2\CapaDatos\obj\Debug\net6.0\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\angeldvvp\source\repos\ProyectoGrupo2\CapaDatos\obj\Debug\net6.0\CapaDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angeldvvp\source\repos\ProyectoGrupo2\CapaDatos\obj\Debug\net6.0\CapaDatos.AssemblyInfoInputs.cache
+C:\Users\angeldvvp\source\repos\ProyectoGrupo2\CapaDatos\obj\Debug\net6.0\CapaDatos.AssemblyInfo.cs
+C:\Users\angeldvvp\source\repos\ProyectoGrupo2\CapaDatos\obj\Debug\net6.0\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\angeldvvp\source\repos\ProyectoGrupo2\CapaDatos\obj\Debug\net6.0\CapaDatos.dll
+C:\Users\angeldvvp\source\repos\ProyectoGrupo2\CapaDatos\obj\Debug\net6.0\refint\CapaDatos.dll
+C:\Users\angeldvvp\source\repos\ProyectoGrupo2\CapaDatos\obj\Debug\net6.0\CapaDatos.pdb
+C:\Users\angeldvvp\source\repos\ProyectoGrupo2\CapaDatos\obj\Debug\net6.0\ref\CapaDatos.dll
